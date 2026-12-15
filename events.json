@@ -10,6 +10,11 @@
     "Place": "Hall"
   },
   {
+    "Name": "ARB Meeting",
+    "Date": "2026-01-08T00:30:00.000Z",
+    "Place": "Village Hall"
+  },
+  {
     "Name": "Board of Trustees Meeting",
     "Date": "2026-01-13T01:00:00.000Z",
     "Place": "Village Hall"
@@ -17,6 +22,11 @@
   {
     "Name": "Board of Trustees Meeting",
     "Date": "2026-01-27T01:00:00.000Z",
+    "Place": "Village Hall"
+  },
+  {
+    "Name": "ARB Meeting",
+    "Date": "2026-02-05T00:30:00.000Z",
     "Place": "Village Hall"
   },
   {
@@ -30,6 +40,11 @@
     "Place": "Tuesday Village Hall"
   },
   {
+    "Name": "ARB Meeting",
+    "Date": "2026-03-05T00:30:00.000Z",
+    "Place": "Village Hall"
+  },
+  {
     "Name": "Board of Trustees Meeting",
     "Date": "2026-03-10T01:00:00.000Z",
     "Place": "Village Hall"
@@ -40,6 +55,11 @@
     "Place": "Village Hall"
   },
   {
+    "Name": "ARB Meeting",
+    "Date": "2026-04-02T00:30:00.000Z",
+    "Place": "Village of Babylon"
+  },
+  {
     "Name": "Board of Trustees Meeting",
     "Date": "2026-04-14T01:00:00.000Z",
     "Place": "Tuesday Village Hall"
@@ -47,6 +67,11 @@
   {
     "Name": "Board of Trustees Meeting",
     "Date": "2026-04-28T01:00:00.000Z",
+    "Place": "Village Hall"
+  },
+  {
+    "Name": "ARB Meeting",
+    "Date": "2026-05-07T00:30:00.000Z",
     "Place": "Village Hall"
   },
   {
@@ -60,6 +85,11 @@
     "Place": "Village Hall"
   },
   {
+    "Name": "ARB Meeting",
+    "Date": "2026-06-04T00:30:00.000Z",
+    "Place": "Village Hall"
+  },
+  {
     "Name": "Board of Trustees Meeting",
     "Date": "2026-06-09T01:00:00.000Z",
     "Place": "Village Hall"
@@ -67,6 +97,11 @@
   {
     "Name": "Board of Trustees Meeting",
     "Date": "2026-06-23T01:00:00.000Z",
+    "Place": "Village Hall"
+  },
+  {
+    "Name": "ARB Meeting",
+    "Date": "2026-07-02T00:30:00.000Z",
     "Place": "Village Hall"
   },
   {
@@ -85,6 +120,11 @@
     "Place": "Village Hall"
   },
   {
+    "Name": "ARB Meeting",
+    "Date": "2026-09-03T00:30:00.000Z",
+    "Place": "Village Hall"
+  },
+  {
     "Name": "Board of Trustees Meeting",
     "Date": "2026-09-15T01:00:00.000Z",
     "Place": "Village Hall"
@@ -92,6 +132,11 @@
   {
     "Name": "Board of Trustees Meeting",
     "Date": "2026-09-29T01:00:00.000Z",
+    "Place": "Village Hall"
+  },
+  {
+    "Name": "ARB Meeting",
+    "Date": "2026-10-08T00:30:00.000Z",
     "Place": "Village Hall"
   },
   {
