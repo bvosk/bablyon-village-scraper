@@ -5,11 +5,6 @@
     "Place": "Village Hall"
   },
   {
-    "Name": "ZBA Meeting",
-    "Date": "2026-12-17T00:30:00.000Z",
-    "Place": "Village Hall"
-  },
-  {
     "Name": "Planning Board Meeting",
     "Date": null,
     "Place": "Hall"
@@ -30,6 +25,11 @@
     "Place": "Hall"
   },
   {
+    "Name": "ZBA Meeting",
+    "Date": "2026-01-21T00:30:00.000Z",
+    "Place": "Village Hall"
+  },
+  {
     "Name": "Board of Trustees Meeting",
     "Date": "2026-01-27T01:00:00.000Z",
     "Place": "Village Hall"
@@ -42,6 +42,16 @@
   {
     "Name": "Board of Trustees Meeting",
     "Date": "2026-02-10T01:00:00.000Z",
+    "Place": "Village Hall"
+  },
+  {
+    "Name": "Facade Improvement Board",
+    "Date": "2026-02-11T23:00:00.000Z",
+    "Place": "Hall"
+  },
+  {
+    "Name": "ZBA Meeting",
+    "Date": "2026-02-18T00:30:00.000Z",
     "Place": "Village Hall"
   },
   {
@@ -60,14 +70,29 @@
     "Place": "Village Hall"
   },
   {
+    "Name": "Facade Improvement Board",
+    "Date": "2026-03-11T23:00:00.000Z",
+    "Place": "Hall"
+  },
+  {
     "Name": "Board of Trustees Meeting",
     "Date": "2026-03-24T01:00:00.000Z",
+    "Place": "Village Hall"
+  },
+  {
+    "Name": "ZBA Meeting",
+    "Date": "2026-03-25T00:30:00.000Z",
     "Place": "Village Hall"
   },
   {
     "Name": "ARB Meeting",
     "Date": "2026-04-02T00:30:00.000Z",
     "Place": "Village of Babylon"
+  },
+  {
+    "Name": "Facade Improvement Board",
+    "Date": "2026-04-08T23:00:00.000Z",
+    "Place": "Hall"
   },
   {
     "Name": "Board of Trustees Meeting",
@@ -80,6 +105,11 @@
     "Place": "Village Hall"
   },
   {
+    "Name": "ZBA Meeting",
+    "Date": "2026-04-29T00:30:00.000Z",
+    "Place": "Village Hall"
+  },
+  {
     "Name": "ARB Meeting",
     "Date": "2026-05-07T00:30:00.000Z",
     "Place": "Village Hall"
@@ -87,6 +117,16 @@
   {
     "Name": "Board of Trustees Meeting",
     "Date": "2026-05-12T01:00:00.000Z",
+    "Place": "Village Hall"
+  },
+  {
+    "Name": "Facade Improvement Board",
+    "Date": "2026-05-13T23:00:00.000Z",
+    "Place": "Hall"
+  },
+  {
+    "Name": "ZBA Meeting",
+    "Date": "2026-05-20T00:30:00.000Z",
     "Place": "Village Hall"
   },
   {
@@ -105,6 +145,16 @@
     "Place": "Village Hall"
   },
   {
+    "Name": "Facade Improvement Board",
+    "Date": "2026-06-10T23:00:00.000Z",
+    "Place": "Village Hall"
+  },
+  {
+    "Name": "ZBA Meeting",
+    "Date": "2026-06-17T00:30:00.000Z",
+    "Place": "Village Hall"
+  },
+  {
     "Name": "Board of Trustees Meeting",
     "Date": "2026-06-23T01:00:00.000Z",
     "Place": "Village Hall"
@@ -115,8 +165,18 @@
     "Place": "Village Hall"
   },
   {
+    "Name": "Facade Improvement Board",
+    "Date": "2026-07-08T23:00:00.000Z",
+    "Place": "Hall"
+  },
+  {
     "Name": "Board of Trustees Meeting",
     "Date": "2026-07-14T01:00:00.000Z",
+    "Place": "Village Hall"
+  },
+  {
+    "Name": "ZBA Meeting",
+    "Date": "2026-07-22T00:30:00.000Z",
     "Place": "Village Hall"
   },
   {
@@ -135,8 +195,18 @@
     "Place": "Village Hall"
   },
   {
+    "Name": "Facade Improvement Board",
+    "Date": "2026-09-09T23:00:00.000Z",
+    "Place": "Village Hall"
+  },
+  {
     "Name": "Board of Trustees Meeting",
     "Date": "2026-09-15T01:00:00.000Z",
+    "Place": "Village Hall"
+  },
+  {
+    "Name": "ZBA Meeting",
+    "Date": "2026-09-16T00:30:00.000Z",
     "Place": "Village Hall"
   },
   {
@@ -155,6 +225,16 @@
     "Place": "Village of Babylon"
   },
   {
+    "Name": "Facade Improvement Board ",
+    "Date": "2026-10-14T23:00:00.000Z",
+    "Place": "Hall"
+  },
+  {
+    "Name": "ZBA Meeting",
+    "Date": "2026-10-21T00:30:00.000Z",
+    "Place": "Village Hall"
+  },
+  {
     "Name": "Board of Trustees Meeting",
     "Date": "2026-10-27T01:00:00.000Z",
     "Place": "Village Hall"
@@ -165,13 +245,33 @@
     "Place": "Village Hall"
   },
   {
+    "Name": "Facade Improvement Board ",
+    "Date": "2026-11-04T23:00:00.000Z",
+    "Place": "Village Hall"
+  },
+  {
     "Name": "Board of Trustees Meeting",
     "Date": "2026-11-10T01:00:00.000Z",
     "Place": "Village Hall"
   },
   {
+    "Name": "ZBA Meeting",
+    "Date": "2026-11-18T00:30:00.000Z",
+    "Place": "Village Hall"
+  },
+  {
+    "Name": "Facade Improvement Board",
+    "Date": "2026-12-09T23:00:00.000Z",
+    "Place": "Village Hall"
+  },
+  {
     "Name": "Board of Trustees Meeting ",
     "Date": "2026-12-15T01:00:00.000Z",
+    "Place": "Village Hall"
+  },
+  {
+    "Name": "ZBA Meeting",
+    "Date": "2026-12-16T00:30:00.000Z",
     "Place": "Village Hall"
   }
 ]
